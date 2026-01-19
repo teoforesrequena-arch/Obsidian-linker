@@ -1,0 +1,7 @@
+__pycache__/
+*.DS_Store
+*.bak
+*.zip
+venv/
+.idea/
+.vscode/
